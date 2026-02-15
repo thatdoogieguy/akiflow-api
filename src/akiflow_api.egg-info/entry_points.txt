@@ -1,0 +1,2 @@
+[console_scripts]
+akiflow = akiflow_api.cli:main

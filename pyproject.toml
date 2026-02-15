@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "akiflow-api"
+version = "0.1.0"
+description = "Unofficial Akiflow API client (reverse-engineered) — create/update tasks, list calendars, etc."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.28.0",
+]
+
+[project.optional-dependencies]
+server = [
+    "uvicorn[standard]>=0.24.0",
+    "fastapi>=0.104.0",
+]
+dev = [
+    "playwright>=1.40.0",
+]
+
+[project.scripts]
+akiflow = "akiflow_api.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

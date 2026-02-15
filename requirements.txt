@@ -1,0 +1,4 @@
+requests>=2.28.0
+
+# Optional: for scripts/login_and_save_token.py (browser login → capture token)
+# playwright>=1.40.0
